@@ -13,7 +13,7 @@
 [release]
 # Upstream release tag (GitHub `vX.Y.Z` style). MUST match the leading
 # component of the asset filenames below.
-version = "v0.27.0"
+version = "v0.85.0"
 
 # URL template — ``{platform}`` is replaced at install time with one of
 # the keys under ``[platforms]``. CodexBar's release-cli.yml workflow
@@ -48,13 +48,13 @@ checksums_asset = ""
 # Wave 2). The Dockerfile build fails closed when an empty entry is hit.
 
 [platforms.linux-x86_64]
-sha256 = ""
+sha256 = "adaa5c7b4e09e26b135e5b958705a746189b289ade7fc3c26b1d0538259572a5"
 
 [platforms.linux-aarch64]
-sha256 = ""
+sha256 = "209d475d23e676f463590c9f304c58c0673b924ef618c58bc4629dee79e420b5"
 
 [platforms.macos-arm64]
-sha256 = ""
+sha256 = "741c2d6f18c895b1c2ccf79893f287deac1d62ececb31f5a338473eb1e69f308"
 
 [platforms.macos-x86_64]
-sha256 = ""
+sha256 = "d97ab99c5195d963a3385e3ca8c6e3f3bba846bf4b80fa70dd67f58bc9fc6abe"
